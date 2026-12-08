@@ -11,12 +11,19 @@
 .window {
   width: 100%;
 
-  border-top: 3px solid white;
+  /* border-top: 3px solid white;
   border-left: 3px solid white;
   border-right: 3px solid var(--color-dark-amethyst);
-  border-bottom: 3px solid var(--color-dark-amethyst);
+  border-bottom: 3px solid var(--color-dark-amethyst); */
+  border-radius: 10px;
+  border: 2px solid #d698b1;
+  box-shadow: 0px 0px 8px #d698b1;
 
-  background: color-mix(in srgb, var(--color-pale-rose) 100%, transparent);
+  text-align: left;
+
+  background-color: #000002;
+  color: #d698b1 !important;
+  /* background: color-mix(in srgb, var(--color-pale-rose) 100%, transparent); */
   color: var(--color-dark-amethyst);
   font-family: "VT323", monospace;
 }
@@ -24,23 +31,27 @@
 .window-header {
   width: 100%;
   text-align: left;
-  padding: 3px 6px;
-  background-color: var(--color-bubbelgum-bliss);
-  color: var(--color-lavender-blush);
-  font-size: larger;
+  padding: 8px 12px;
+  /* background-color: var(--color-bubbelgum-bliss); */
+  color: #d698b1;
+  /* font-size: larger; */
+
+  border-radius: 10px 10px 0 0;
+  border-bottom: 2px dashed #492936;
 
   display: flex;
   justify-content: space-between;
 }
 
 .button {
-  background: var(--color-lavender-blush);
+  /* background: var(--color-lavender-blush);
 
   border-top: 2px solid white;
   border-left: 2px solid white;
   border-right: 2px solid var(--color-dark-amethyst);
-  border-bottom: 2px solid var(--color-dark-amethyst);
+  border-bottom: 2px solid var(--color-dark-amethyst); */
 
+  /* text-align: left; */
   padding: 4px 8px;
 }
 
@@ -52,22 +63,25 @@
   align-items: center;
   justify-content: center;
 
+  color: #d698b1 !important;
+  /* 
   background: var(--color-lavender-blush);
 
   border-top: 2px solid white;
   border-left: 2px solid white;
   border-right: 2px solid var(--color-dark-amethyst);
-  border-bottom: 2px solid var(--color-dark-amethyst);
+  border-bottom: 2px solid var(--color-dark-amethyst); */
 }
 
 .window-button svg {
   width: 14px;
   height: 14px;
-  color: var(--color-dark-amethyst);
+  /* color: var(--color-dark-amethyst); */
 }
 
 .window-body {
-  padding: 0px 20px 20px 20px;
+  padding: 0px 10px 10px 10px;
+  text-align: left;
 }
 
 .taskbar {
